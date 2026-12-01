@@ -19,7 +19,7 @@ jobs:
       - run: pip install scholarly requests "bibtexparser<2"
       - name: Fetch publications
         env:
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}   # optional, see README
+          SERPAPI_KEY: ${{ secrets.SERPAPI_RTMDRR }}   # optional, see README
           USE_FREE_PROXY: "0"
         run: python scripts/update_publications.py
       - name: Commit if changed
