@@ -1,287 +1,434 @@
 {
- "updated": "2026-10-04",
- "source": "seed (CV, August 2026) - replaced automatically by Google Scholar data",
+ "updated": "2026-12-01",
+ "source": "Google Scholar via SerpAPI",
  "scholar_id": "ZB0tZNEAAAAJ",
- "metrics": null,
+ "metrics": {
+  "citations": 2736,
+  "h_index": 14
+ },
  "publications": [
   {
-   "title": "Detecting behavioral and emotional themes through latent and explicit knowledge",
-   "authors": "O Mcdossi, R Klein, A Shaer, R Dror, A Solomon",
-   "venue": "Systems 14 (2)",
+   "title": "Online Mistake Detection in Instruction-Conditioned Procedural Video",
+   "authors": "A Feldman, I Shimshoni, R Dror",
+   "venue": "arXiv preprint arXiv:2611.25567, 2026",
    "year": 2026,
    "citations": null,
-   "url": "https://doi.org/10.3390/systems14020123",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:ZHo1McVdvXMC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:ZHo1McVdvXMC"
   },
   {
-   "title": "Breaking the ceiling: Mitigating extreme response bias in surveys using an open-ended adaptive-testing system and LLM-based response analysis",
-   "authors": "M Gish, A Nowominski, R Dror",
-   "venue": "AI 7 (2)",
+   "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+   "authors": "N Omar, R Dror, A Gueta, A Gal, R Reichart, N Calderon",
+   "venue": "arXiv preprint arXiv:2611.26073, 2026",
    "year": 2026,
    "citations": null,
-   "url": "https://doi.org/10.3390/ai7020073",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:SeFeTyx0c_EC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:SeFeTyx0c_EC"
   },
   {
-   "title": "Entomophobia is a determinant of domestic insecticide use",
-   "authors": "R Dror, M Gish",
-   "venue": "Journal of Integrated Pest Management (accepted)",
+   "title": "Lilo: A Multi-Agent Conversational Sandbox for Children's Digital Communication",
+   "authors": "O Elbaum, A Malik, T Malkevich, Z Elyoseph, A Solomon, R Dror, ...",
+   "venue": "arXiv preprint arXiv:2611.14260, 2026",
    "year": 2026,
    "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Entomophobia%20is%20a%20determinant%20of%20domestic%20insecticide%20use%22",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:pqnbT2bcN3wC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:pqnbT2bcN3wC"
   },
   {
-   "title": "Multi-agent framework for adaptive social-emotional learning in children's digital communication",
-   "authors": "A Malik, O Elbaum, T Malkevich, Z Elyoseph, R Dror, A Solomon, O Ayalon",
-   "venue": "Companion Proceedings of IUI",
+   "title": "Deep Persona: A Psychologically Grounded Architecture and Evaluation Framework for Role-Playing Agents and Simulations",
+   "authors": "R Dror, Z Elyoseph, Y Haber, E Refoua, O Ayalon, A Solomon",
+   "venue": "arXiv preprint arXiv:2609.22255, 2026",
    "year": 2026,
    "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Multi-agent%20framework%20for%20adaptive%20social-emotional%20learning%20in%20children%27s%20digital%20communication%22",
-   "scholar_url": null
-  },
-  {
-   "title": "AI planning framework for LLM-based web agents",
-   "authors": "O Shahnovsky, R Dror",
-   "venue": "arXiv preprint arXiv:2603.12710",
-   "year": 2026,
-   "citations": null,
-   "url": "https://arxiv.org/abs/2603.12710",
-   "scholar_url": null
-  },
-  {
-   "title": "Deep Persona: A psychologically grounded architecture and evaluation framework for role-playing agents and simulations",
-   "authors": "R Dror, Z Elyoseph, Y Haber, E Refua, O Ayalon, A Solomon",
-   "venue": "arXiv preprint arXiv:2609.22255",
-   "year": 2026,
-   "citations": null,
-   "url": "https://arxiv.org/abs/2609.22255",
-   "scholar_url": null
-  },
-  {
-   "title": "The alternative annotator test for LLM-as-a-judge: How to statistically justify replacing human annotators with LLMs",
-   "authors": "N Calderon, R Reichart, R Dror",
-   "venue": "Proceedings of ACL",
-   "year": 2025,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22The%20alternative%20annotator%20test%20for%20LLM-as-a-judge%3A%20How%20to%20statistically%20justify%20replacing%20human%20annotators%20with%20LLMs%22",
-   "scholar_url": null
-  },
-  {
-   "title": "Image-based POI identification for mobile museum guides: Design, implementation, and user evaluation",
-   "authors": "B Egbariya, R Dror, T Kuflik, I Shimshoni",
-   "venue": "Heritage 8 (7)",
-   "year": 2025,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Image-based%20POI%20identification%20for%20mobile%20museum%20guides%3A%20Design%2C%20implementation%2C%20and%20user%20evaluation%22",
-   "scholar_url": null
-  },
-  {
-   "title": "Diffusion-driven inertial generated data for smartphone location classification",
-   "authors": "N Cohen, R Dror, I Klein",
-   "venue": "International Conference on Indoor Positioning and Indoor Navigation (IPIN)",
-   "year": 2025,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Diffusion-driven%20inertial%20generated%20data%20for%20smartphone%20location%20classification%22",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:g5m5HwL7SMYC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:g5m5HwL7SMYC"
   },
   {
    "title": "Diffusion denoiser-aided gyrocompassing",
    "authors": "G Ben-Arie, D Engelsman, R Dror, I Klein",
-   "venue": "Measurement (accepted); arXiv:2507.21245",
+   "venue": "Measurement, 122370, 2026",
+   "year": 2026,
+   "citations": 4,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:hMod-77fHWUC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:hMod-77fHWUC"
+  },
+  {
+   "title": "Multi-Agent Framework for Adaptive Social-Emotional Learning in Children's Digital Communication",
+   "authors": "A Malik, O Elbaum, T Malkevich, Z Elyoseph, A Solomon, R Dror, ...",
+   "venue": "Companion Proceedings of the 31st International Conference on Intelligent …, 2026",
+   "year": 2026,
+   "citations": 1,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:RYcK_YlVTxYC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:RYcK_YlVTxYC"
+  },
+  {
+   "title": "AI planning framework for LLM-based web agents",
+   "authors": "O Shahnovsky, R Dror",
+   "venue": "arXiv preprint arXiv:2603.12710, 2026",
+   "year": 2026,
+   "citations": 4,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:lSLTfruPkqcC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:lSLTfruPkqcC"
+  },
+  {
+   "title": "Detecting Behavioral and Emotional Themes Through Latent and Explicit Knowledge",
+   "authors": "O Mcdossi, R Klein, A Shaer, R Dror, A Solomon",
+   "venue": "Systems 14 (2), 123, 2026",
+   "year": 2026,
+   "citations": null,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:BqipwSGYUEgC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:BqipwSGYUEgC"
+  },
+  {
+   "title": "Breaking the Ceiling: Mitigating Extreme Response Bias in Surveys Using an Open-Ended Adaptive-Testing System and LLM-Based Response Analysis",
+   "authors": "M Gish, A Nowominski, R Dror",
+   "venue": "AI 7 (2), 73, 2026",
+   "year": 2026,
+   "citations": 8,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:YFjsv_pBGBYC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:YFjsv_pBGBYC"
+  },
+  {
+   "title": "Entomophobia is a determinant of household insecticide use",
+   "authors": "R Dror, M Gish",
+   "venue": "Journal of Integrated Pest Management 17 (1), pmag025, 2026",
+   "year": 2026,
+   "citations": null,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:35N4QoGY0k4C",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:35N4QoGY0k4C"
+  },
+  {
+   "title": "GEM2 Workshop: Generation, Evaluation & Metrics",
+   "authors": "O Arviv, M Clinciu, K Dhole, R Dror, E Habba, I Itzhak, Y Perlitz, ...",
+   "venue": "Annual Meeting of the Association for Computational Linguistics, 2025",
    "year": 2025,
    "citations": null,
-   "url": "https://arxiv.org/abs/2507.21245",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:blknAaTinKkC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:blknAaTinKkC"
   },
   {
-   "title": "State of what art? A call for multi-prompt LLM evaluation",
-   "authors": "M Mizrahi, G Kaplan, D Malkin, R Dror, D Shahaf, G Stanovsky",
-   "venue": "Transactions of the Association for Computational Linguistics 12",
-   "year": 2024,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22State%20of%20what%20art%3F%20A%20call%20for%20multi-prompt%20LLM%20evaluation%22",
-   "scholar_url": null
+   "title": "Image-Based POI Identification for Mobile Museum Guides: Design, Implementation, and User Evaluation",
+   "authors": "B Egbariya, R Dror, T Kuflik, I Shimshoni",
+   "venue": "Heritage 8 (7), 266, 2025",
+   "year": 2025,
+   "citations": 2,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:JV2RwH3_ST0C",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:JV2RwH3_ST0C"
   },
   {
-   "title": "The curator's helper",
-   "authors": "R Dror, D Hutchinson, M Jones, V Van Hyning, T Kuflik",
-   "venue": "Adjunct Proceedings of UMAP",
-   "year": 2024,
+   "title": "Proceedings of the Fourth Workshop on Generation, Evaluation and Metrics (GEM²)",
+   "authors": "O Arviv, M Clinciu, K Dhole, R Dror, S Gehrmann, E Habba, I Itzhak, ...",
+   "venue": "Proceedings of the Fourth Workshop on Generation, Evaluation and Metrics (GEM²), 2025",
+   "year": 2025,
    "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22The%20curator%27s%20helper%22",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:M05iB0D1s5AC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:M05iB0D1s5AC"
+  },
+  {
+   "title": "Diffusion-Driven Inertial Generated Data for Smartphone Location Classification",
+   "authors": "N Cohen, R Dror, I Klein",
+   "venue": "Proceedings of the 15th International Conference on Indoor Positioning and …, 2025",
+   "year": 2025,
+   "citations": 5,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:M3NEmzRMIkIC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:M3NEmzRMIkIC"
+  },
+  {
+   "title": "The alternative annotator test for llm-as-a-judge: How to statistically justify replacing human annotators with llms",
+   "authors": "N Calderon, R Reichart, R Dror",
+   "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational …, 2025",
+   "year": 2025,
+   "citations": 180,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:TFP_iSt0sucC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:TFP_iSt0sucC"
+  },
+  {
+   "title": "Using Image-based positioning for seamless localization in cultural heritage setting",
+   "authors": "B Egbariya",
+   "venue": "PQDT-Global, 2025",
+   "year": 2025,
+   "citations": null,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:k_IJM867U9cC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:k_IJM867U9cC"
   },
   {
    "title": "Using facial expressions to predict process mining task performance",
    "authors": "L Shalev, I Hadar, R Dror, A Solomon, E Sorokina, MW Raymond, P Soffer",
-   "venue": "International Conference on Process Mining",
+   "venue": "International Conference on Process Mining, 559-571, 2024",
    "year": 2024,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Using%20facial%20expressions%20to%20predict%20process%20mining%20task%20performance%22",
-   "scholar_url": null
+   "citations": 3,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:isC4tDSrTZIC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:isC4tDSrTZIC"
   },
   {
-   "title": "Zero-shot on-the-fly event schema induction",
-   "authors": "R Dror, H Wang, D Roth",
-   "venue": "Findings of EACL",
-   "year": 2023,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Zero-shot%20on-the-fly%20event%20schema%20induction%22",
-   "scholar_url": null
+   "title": "State of what art? a call for multi-prompt llm evaluation",
+   "authors": "M Mizrahi, G Kaplan, D Malkin, R Dror, D Shahaf, G Stanovsky",
+   "venue": "Transactions of the Association for Computational Linguistics 12, 933-949, 2024",
+   "year": 2024,
+   "citations": 621,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:4JMBOYKVnBMC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:4JMBOYKVnBMC"
   },
   {
-   "title": "Human-in-the-loop schema induction",
-   "authors": "T Zhang, I Tham, Z Hou, J Ren, L Zhou, H Xu, L Zhang, LJ Martin, R Dror, S Li, H Ji, M Palmer, S Brown, R Suchocki, C Callison-Burch",
-   "venue": "Proceedings of ACL: System Demonstrations",
-   "year": 2023,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Human-in-the-loop%20schema%20induction%22",
-   "scholar_url": null
-  },
-  {
-   "title": "140 characters of justice? The promise and perils of using social media to reveal lay punishment perspectives",
-   "authors": "I Ravid, R Dror",
-   "venue": "University of Illinois Law Review",
-   "year": 2023,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22140%20characters%20of%20justice%3F%20The%20promise%20and%20perils%20of%20using%20social%20media%20to%20reveal%20lay%20punishment%20perspectives%22",
-   "scholar_url": null
-  },
-  {
-   "title": "DMLR: Data-centric machine learning research - past, present and future",
-   "authors": "L Oala, M Maskey, L Bat-Leah, A Parrish, NM Gürel, TS Kuo, Y Liu, R Dror, D Brajovic, X Yao, M Bartolo",
-   "venue": "arXiv preprint arXiv:2311.13028",
-   "year": 2023,
-   "citations": null,
-   "url": "https://arxiv.org/abs/2311.13028",
-   "scholar_url": null
-  },
-  {
-   "title": "The Eval4NLP 2023 shared task on prompting large language models as explainable metrics",
-   "authors": "C Leiter, J Opitz, D Deutsch, Y Gao, R Dror, S Eger",
-   "venue": "arXiv preprint arXiv:2310.19792",
-   "year": 2023,
-   "citations": null,
-   "url": "https://arxiv.org/abs/2310.19792",
-   "scholar_url": null
+   "title": "The Curator's Helper",
+   "authors": "R Dror, D Hutchinson, M Jones, V Van Hyning, T Kuflik",
+   "venue": "Adjunct Proceedings of the 32nd ACM Conference on User Modeling, Adaptation …, 2024",
+   "year": 2024,
+   "citations": 11,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:iH-uZ7U-co4C",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:iH-uZ7U-co4C"
   },
   {
    "title": "Proceedings of the 4th Workshop on Evaluation and Comparison of NLP Systems",
    "authors": "D Deutsch, R Dror, S Eger, Y Gao, C Leiter, J Opitz, A Rücklé",
-   "venue": "Eval4NLP 2023",
+   "venue": "Proceedings of the 4th Workshop on Evaluation and Comparison of NLP Systems, 2023",
    "year": 2023,
    "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Proceedings%20of%20the%204th%20Workshop%20on%20Evaluation%20and%20Comparison%20of%20NLP%20Systems%22",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:j3f4tGmQtD8C",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:j3f4tGmQtD8C"
   },
   {
-   "title": "RESIN-11: Schema-guided event prediction for 11 newsworthy scenarios",
-   "authors": "X Du, Z Zhang, S Li, P Yu, H Wang, T Lai, ..., R Dror, ..., H Ji",
-   "venue": "Proceedings of NAACL: System Demonstrations",
-   "year": 2022,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22RESIN-11%3A%20Schema-guided%20event%20prediction%20for%2011%20newsworthy%20scenarios%22",
-   "scholar_url": null
+   "title": "The eval4nlp 2023 shared task on prompting large language models as explainable metrics",
+   "authors": "C Leiter, J Opitz, D Deutsch, Y Gao, R Dror, S Eger",
+   "venue": "Proceedings of the 4th Workshop on Evaluation and Comparison of NLP Systems …, 2023",
+   "year": 2023,
+   "citations": 37,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:RHpTSmoSYBkC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:RHpTSmoSYBkC"
   },
   {
-   "title": "Re-examining system-level correlations of automatic summarization evaluation metrics",
-   "authors": "D Deutsch, R Dror, D Roth",
-   "venue": "Proceedings of NAACL",
-   "year": 2022,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Re-examining%20system-level%20correlations%20of%20automatic%20summarization%20evaluation%20metrics%22",
-   "scholar_url": null
+   "title": "Human-in-the-loop schema induction",
+   "authors": "T Zhang, I Tham, Z Hou, J Ren, L Zhou, H Xu, L Zhang, LJ Martin, R Dror, ...",
+   "venue": "Proceedings of the 61st Annual Meeting of the Association for Computational …, 2023",
+   "year": 2023,
+   "citations": 33,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:R3hNpaxXUhUC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:R3hNpaxXUhUC"
+  },
+  {
+   "title": "Zero-shot on-the-fly event schema induction",
+   "authors": "R Dror, H Wang, D Roth",
+   "venue": "Findings of the Association for Computational Linguistics: EACL 2023, 705-725, 2023",
+   "year": 2023,
+   "citations": 32,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:HDshCWvjkbEC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:HDshCWvjkbEC"
+  },
+  {
+   "title": "DMLR: Data-centric Machine Learning Research -- Past, Present and Future",
+   "authors": "L Oala, M Maskey, L Bat-Leah, A Parrish, NM Gürel, TS Kuo, Y Liu, R Dror, ...",
+   "venue": "arXiv preprint arXiv:2311.13028, 2023",
+   "year": 2023,
+   "citations": 29,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:2P1L_qKh6hAC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:2P1L_qKh6hAC"
+  },
+  {
+   "title": "140 characters of justice? the promise and perils of using social media to reveal lay punishment perspectives",
+   "authors": "I Ravid, R Dror",
+   "venue": "U. Ill. L. Rev., 1473, 2023",
+   "year": 2023,
+   "citations": 2,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:_Qo2XoVZTnwC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:_Qo2XoVZTnwC"
   },
   {
    "title": "On the limitations of reference-free evaluations of generated text",
    "authors": "D Deutsch, R Dror, D Roth",
-   "venue": "Proceedings of EMNLP",
+   "venue": "Proceedings of the 2022 Conference on Empirical Methods in Natural Language …, 2022",
+   "year": 2022,
+   "citations": 100,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:TQgYirikUcIC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:TQgYirikUcIC"
+  },
+  {
+   "title": "RESIN-11: Schema-guided event prediction for 11 newsworthy scenarios",
+   "authors": "X Du, Z Zhang, S Li, P Yu, H Wang, T Lai, X Lin, Z Wang, I Liu, B Zhou, ...",
+   "venue": "Proceedings of the 2022 Conference of the North American Chapter of the …, 2022",
+   "year": 2022,
+   "citations": 50,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:ZeXyd9-uunAC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:ZeXyd9-uunAC"
+  },
+  {
+   "title": "Re-examining system-level correlations of automatic summarization evaluation metrics",
+   "authors": "D Deutsch, R Dror, D Roth",
+   "venue": "Proceedings of the 2022 Conference of the North American Chapter of the …, 2022",
+   "year": 2022,
+   "citations": 64,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:L8Ckcad2t8MC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:L8Ckcad2t8MC"
+  },
+  {
+   "title": "Statistical significance in NLP",
+   "authors": "R Dror, L Peled-Cohen, S Shlomov, R Reichart",
+   "venue": "Statistical Significance Testing for Natural Language Processing, 23-33, 2022",
+   "year": 2022,
+   "citations": 2,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:J_g5lzvAfSwC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:J_g5lzvAfSwC"
+  },
+  {
+   "title": "Open Questions and Challenges",
+   "authors": "R Dror, L Peled-Cohen, S Shlomov, R Reichart",
+   "venue": "Statistical Significance Testing for Natural Language Processing, 75-77, 2022",
    "year": 2022,
    "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22On%20the%20limitations%20of%20reference-free%20evaluations%20of%20generated%20text%22",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:NaGl4SEjCO4C",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:NaGl4SEjCO4C"
+  },
+  {
+   "title": "Replicability Analysis",
+   "authors": "R Dror, L Peled-Cohen, S Shlomov, R Reichart",
+   "venue": "Statistical Significance Testing for Natural Language Processing, 51-73, 2022",
+   "year": 2022,
+   "citations": null,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:RGFaLdJalmkC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:RGFaLdJalmkC"
+  },
+  {
+   "title": "Deep Significance",
+   "authors": "R Dror, L Peled-Cohen, S Shlomov, R Reichart",
+   "venue": "Statistical Significance Testing for Natural Language Processing, 35-50, 2022",
+   "year": 2022,
+   "citations": 1,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:ns9cj8rnVeAC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:ns9cj8rnVeAC"
+  },
+  {
+   "title": "Statistical Significance Tests",
+   "authors": "R Dror, L Peled-Cohen, S Shlomov, R Reichart",
+   "venue": "Statistical Significance Testing for Natural Language Processing, 9-21, 2022",
+   "year": 2022,
+   "citations": 3,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:O3NaXMp0MMsC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:O3NaXMp0MMsC"
+  },
+  {
+   "title": "Statistical Hypothesis Testing",
+   "authors": "R Dror, L Peled-Cohen, S Shlomov, R Reichart",
+   "venue": "Statistical Significance Testing for Natural Language Processing, 3-7, 2022",
+   "year": 2022,
+   "citations": null,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:GnPB-g6toBAC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:GnPB-g6toBAC"
   },
   {
    "title": "A statistical analysis of summarization evaluation metrics using resampling methods",
    "authors": "D Deutsch, R Dror, D Roth",
-   "venue": "Transactions of the Association for Computational Linguistics 9",
+   "venue": "Transactions of the Association for Computational Linguistics 9, 1132-1146, 2021",
    "year": 2021,
+   "citations": 119,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:QIV2ME_5wuYC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:QIV2ME_5wuYC"
+  },
+  {
+   "title": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop",
+   "authors": "S Rijhwani, J Liu, Y Wang, R Dror",
+   "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational …, 2020",
+   "year": 2020,
    "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22A%20statistical%20analysis%20of%20summarization%20evaluation%20metrics%20using%20resampling%20methods%22",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:9ZlFYXVOiuMC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:9ZlFYXVOiuMC"
+  },
+  {
+   "title": "The Structured Weighted Violations MIRA",
+   "authors": "D Ringel, R Dror, R Reichart",
+   "venue": "arXiv preprint arXiv:2005.04418, 2020",
+   "year": 2020,
+   "citations": null,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:mVmsd5A6BfQC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:mVmsd5A6BfQC"
   },
   {
    "title": "Statistical significance testing for natural language processing",
    "authors": "R Dror, L Peled-Cohen, S Shlomov, R Reichart",
-   "venue": "Synthesis Lectures on Human Language Technologies, Morgan & Claypool",
+   "venue": "Morgan & Claypool Publishers, 2020",
    "year": 2020,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Statistical%20significance%20testing%20for%20natural%20language%20processing%22",
-   "scholar_url": null
+   "citations": 94,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:Wp0gIr-vW9MC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:Wp0gIr-vW9MC"
   },
   {
-   "title": "The structured weighted violations MIRA",
-   "authors": "D Ringel, R Dror, R Reichart",
-   "venue": "arXiv preprint arXiv:2005.04418",
-   "year": 2020,
-   "citations": null,
-   "url": "https://arxiv.org/abs/2005.04418",
-   "scholar_url": null
-  },
-  {
-   "title": "Deep dominance - how to properly compare deep neural models",
-   "authors": "R Dror, S Shlomov, R Reichart",
-   "venue": "Proceedings of ACL",
+   "title": "Pareto-efficient probabilistic solutions",
+   "authors": "A Kantor, M Masin, S Shlomov, R Dror",
+   "venue": "US Patent App. 15/905,988, 2019",
    "year": 2019,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Deep%20dominance%20-%20how%20to%20properly%20compare%20deep%20neural%20models%22",
-   "scholar_url": null
+   "citations": 2,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:4DMP91E08xMC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:4DMP91E08xMC"
   },
   {
-   "title": "The hitchhiker's guide to testing statistical significance in natural language processing",
-   "authors": "R Dror, G Baumer, S Shlomov, R Reichart",
-   "venue": "Proceedings of ACL",
-   "year": 2018,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22The%20hitchhiker%27s%20guide%20to%20testing%20statistical%20significance%20in%20natural%20language%20processing%22",
-   "scholar_url": null
+   "title": "Deep dominance-how to properly compare deep neural models",
+   "authors": "R Dror, S Shlomov, R Reichart",
+   "venue": "Proceedings of the 57th annual meeting of the association for computational …, 2019",
+   "year": 2019,
+   "citations": 248,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:aqlVkmm33-oC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:aqlVkmm33-oC"
   },
   {
    "title": "Recommended statistical significance tests for NLP tasks",
    "authors": "R Dror, R Reichart",
-   "venue": "arXiv preprint arXiv:1809.01448",
+   "venue": "arXiv preprint arXiv:1809.01448, 2018",
    "year": 2018,
-   "citations": null,
-   "url": "https://arxiv.org/abs/1809.01448",
-   "scholar_url": null
+   "citations": 1,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:qxL8FJ1GzNcC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:qxL8FJ1GzNcC"
   },
   {
-   "title": "Replicability analysis for natural language processing: Testing significance with multiple datasets",
+   "title": "The hitchhiker’s guide to testing statistical significance in natural language processing",
+   "authors": "R Dror, G Baumer, S Shlomov, R Reichart",
+   "venue": "Proceedings of the 56th annual meeting of the association for computational …, 2018",
+   "year": 2018,
+   "citations": 978,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:4TOpqqG69KYC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:4TOpqqG69KYC"
+  },
+  {
+   "title": "Replicability Analysis for Natural Language Processing: Testing Significance with Multiple Datasets",
    "authors": "R Dror, G Baumer, M Bogomolov, R Reichart",
-   "venue": "Transactions of the Association for Computational Linguistics 5",
+   "venue": "Transactions of the Association for Computational Linguistics 5, 471--486, 2017",
    "year": 2017,
-   "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Replicability%20analysis%20for%20natural%20language%20processing%3A%20Testing%20significance%20with%20multiple%20datasets%22",
-   "scholar_url": null
+   "citations": 101,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:YOwf2qJgpHMC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:YOwf2qJgpHMC"
   },
   {
    "title": "Set-SMAA for finding preferable multi-objective solutions",
    "authors": "R Dror, A Kantor, M Masin, S Shlomov",
-   "venue": "Proceedings of GECCO Companion",
+   "venue": "Proceedings of the Genetic and Evolutionary Computation Conference Companion …, 2017",
    "year": 2017,
    "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22Set-SMAA%20for%20finding%20preferable%20multi-objective%20solutions%22",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:M3ejUd6NZC8C",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:M3ejUd6NZC8C"
   },
   {
-   "title": "The structured weighted violations perceptron algorithm",
-   "authors": "R Dror, R Reichart",
-   "venue": "Proceedings of EMNLP",
+   "title": "The Structured Weighted Violations Perceptron Algorithm",
+   "authors": "RDR Reichart",
+   "venue": "Conference on Empirical Methods in Natural Language Processing, 469–478, 2016",
    "year": 2016,
+   "citations": 1,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:_kc_bZDykSQC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:_kc_bZDykSQC"
+  },
+  {
+   "title": "The Structured Weighted Violations Perceptron Algorithm-Supplementary Material",
+   "authors": "R Dror, R Reichart",
+   "venue": "",
+   "year": null,
    "citations": null,
-   "url": "https://scholar.google.com/scholar?q=%22The%20structured%20weighted%20violations%20perceptron%20algorithm%22",
-   "scholar_url": null
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:maZDTaKrznsC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:maZDTaKrznsC"
+  },
+  {
+   "title": "Using Image-Based Positioning for Seamless Localization in Cultural Heritage Setting",
+   "authors": "T Kuflik, B Egbariya, R Dror, I Shimshoni",
+   "venue": "Available at SSRN 5047906, 0",
+   "year": null,
+   "citations": null,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:bEWYMUwI8FkC",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:bEWYMUwI8FkC"
   }
  ]
 }
