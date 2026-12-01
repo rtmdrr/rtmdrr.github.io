@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install scholarly requests
+      - run: pip install scholarly requests "bibtexparser<2"
       - name: Fetch publications
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}   # optional, see README
