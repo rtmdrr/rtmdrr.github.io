@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-07",
  "source": "Google Scholar via SerpAPI",
  "scholar_id": "ZB0tZNEAAAAJ",
  "metrics": {
-  "citations": 2736,
+  "citations": 2789,
   "h_index": 14
  },
  "publications": [
@@ -48,7 +48,7 @@
    "authors": "G Ben-Arie, D Engelsman, R Dror, I Klein",
    "venue": "Measurement, 122370, 2026",
    "year": 2026,
-   "citations": 4,
+   "citations": 5,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:hMod-77fHWUC",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:hMod-77fHWUC"
   },
@@ -138,7 +138,7 @@
    "authors": "N Calderon, R Reichart, R Dror",
    "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational …, 2025",
    "year": 2025,
-   "citations": 180,
+   "citations": 185,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:TFP_iSt0sucC",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:TFP_iSt0sucC"
   },
@@ -165,7 +165,7 @@
    "authors": "M Mizrahi, G Kaplan, D Malkin, R Dror, D Shahaf, G Stanovsky",
    "venue": "Transactions of the Association for Computational Linguistics 12, 933-949, 2024",
    "year": 2024,
-   "citations": 621,
+   "citations": 630,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:4JMBOYKVnBMC",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:4JMBOYKVnBMC"
   },
@@ -255,7 +255,7 @@
    "authors": "D Deutsch, R Dror, D Roth",
    "venue": "Proceedings of the 2022 Conference of the North American Chapter of the …, 2022",
    "year": 2022,
-   "citations": 64,
+   "citations": 66,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:L8Ckcad2t8MC",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:L8Ckcad2t8MC"
   },
@@ -318,7 +318,7 @@
    "authors": "D Deutsch, R Dror, D Roth",
    "venue": "Transactions of the Association for Computational Linguistics 9, 1132-1146, 2021",
    "year": 2021,
-   "citations": 119,
+   "citations": 123,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:QIV2ME_5wuYC",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:QIV2ME_5wuYC"
   },
@@ -363,7 +363,7 @@
    "authors": "R Dror, S Shlomov, R Reichart",
    "venue": "Proceedings of the 57th annual meeting of the association for computational …, 2019",
    "year": 2019,
-   "citations": 248,
+   "citations": 250,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:aqlVkmm33-oC",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:aqlVkmm33-oC"
   },
@@ -381,7 +381,7 @@
    "authors": "R Dror, G Baumer, S Shlomov, R Reichart",
    "venue": "Proceedings of the 56th annual meeting of the association for computational …, 2018",
    "year": 2018,
-   "citations": 978,
+   "citations": 1006,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:4TOpqqG69KYC",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:4TOpqqG69KYC"
   },
@@ -390,7 +390,7 @@
    "authors": "R Dror, G Baumer, M Bogomolov, R Reichart",
    "venue": "Transactions of the Association for Computational Linguistics 5, 471--486, 2017",
    "year": 2017,
-   "citations": 101,
+   "citations": 103,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZB0tZNEAAAAJ:YOwf2qJgpHMC",
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZB0tZNEAAAAJ&citation_for_view=ZB0tZNEAAAAJ:YOwf2qJgpHMC"
   },
